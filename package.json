@@ -1,0 +1,156 @@
+{
+  "name": "helio-andes",
+  "uuid": "3fbeca25-3462-4f1c-a0f2-c69d2e893ae5",
+  "lastMigration": 33,
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3000,
+  "hostname": "",
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "64125549-b459-40fd-984a-d246f59d0428"
+    },
+    {
+      "type": "route",
+      "uuid": "d0231a9c-64e7-4c9d-b893-3743d3661d3d"
+    },
+    {
+      "type": "route",
+      "uuid": "0841f1d2-f65a-4dc9-a557-99b92a2a6833"
+    }
+  ],
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "64125549-b459-40fd-984a-d246f59d0428",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "api/servicios/1",
+      "responses": [
+        {
+          "uuid": "ba7e8bb9-7e4b-443b-9a48-a2599e9ecf2b",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        },
+        {
+          "uuid": "70d202fb-99ee-44b8-a767-2c926a1de137",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "d0231a9c-64e7-4c9d-b893-3743d3661d3d",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "services/:id",
+      "responses": [
+        {
+          "uuid": "4f5cd172-ca63-421e-a349-5dabfbac7f73",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "0841f1d2-f65a-4dc9-a557-99b92a2a6833",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "api/ServiceList",
+      "responses": [
+        {
+          "uuid": "cc33e82e-10bd-47c0-bb09-b4fd584d0008",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [],
+  "proxyReqHeaders": [],
+  "proxyResHeaders": [],
+  "data": [],
+  "callbacks": []
+}

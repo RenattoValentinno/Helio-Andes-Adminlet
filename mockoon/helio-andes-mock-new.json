@@ -1,0 +1,172 @@
+{
+  "data": [],
+  "uuid": "f2874b2d-e83b-4219-9f0a-38e800d80390",
+  "lastMigration": 33,
+  "name": "New environment",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3002,
+  "hostname": "",
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "e9f007c6-d39a-4812-b63b-61fa86f524c0"
+    },
+    {
+      "type": "route",
+      "uuid": "3349e461-51e8-4ad1-ae22-73792ceb9acc"
+    },
+    {
+      "type": "route",
+      "uuid": "483b2a45-fc8d-4ce5-a3a5-7edef96da863"
+    },
+    {
+      "type": "route",
+      "uuid": "e3346bfa-9bee-4b67-8893-3522b07cb987"
+    }
+  ],
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "e9f007c6-d39a-4812-b63b-61fa86f524c0",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "api/servicios",
+      "responses": [
+        {
+          "uuid": "1349913f-4e64-42b7-bbf6-2a9dbeb49175",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "3349e461-51e8-4ad1-ae22-73792ceb9acc",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "",
+      "responses": [
+        {
+          "uuid": "5e533253-044b-4bee-959f-0360d4048bfd",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "483b2a45-fc8d-4ce5-a3a5-7edef96da863",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "",
+      "responses": [
+        {
+          "uuid": "7af4388a-337e-4aae-a088-d9cf4429b066",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "e3346bfa-9bee-4b67-8893-3522b07cb987",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "",
+      "responses": [
+        {
+          "uuid": "8e09dd55-5cb6-456e-bca9-3e4a2c613ff9",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [],
+  "proxyReqHeaders": [],
+  "proxyResHeaders": [],
+  "callbacks": []
+}

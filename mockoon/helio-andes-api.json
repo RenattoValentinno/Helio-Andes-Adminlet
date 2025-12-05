@@ -1,0 +1,365 @@
+{
+  "uuid": "f2874b2d-e83b-4219-9f0a-38e800d80390",
+  "lastMigration": 33,
+  "name": "HelioAndes API",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3002,
+  "hostname": "",
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "44a1324d-4ded-4f97-9186-3818600f3d64"
+    },
+    {
+      "type": "route",
+      "uuid": "8ff4382c-ead4-4286-a28c-7981b47d0645"
+    },
+    {
+      "type": "route",
+      "uuid": "f35395fe-41b7-488a-819e-a7db74cfa517"
+    },
+    {
+      "type": "route",
+      "uuid": "07f84303-c683-409c-874b-34a8957a8637"
+    },
+    {
+      "type": "route",
+      "uuid": "d08fb331-5d98-456d-94bb-387e4144a61c"
+    },
+    {
+      "type": "route",
+      "uuid": "b37fcc78-5ac8-4fc4-af74-7a59cf3f94eb"
+    },
+    {
+      "type": "route",
+      "uuid": "915c35de-2c65-42c2-b978-483b3e5f0ec3"
+    },
+    {
+      "type": "route",
+      "uuid": "133201cd-1a1a-4995-9fb3-796a6a02bfd1"
+    }
+  ],
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "44a1324d-4ded-4f97-9186-3818600f3d64",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/servicios",
+      "responses": [
+        {
+          "uuid": "291bcd8a-b9d7-468e-a46f-c55aa88200d4",
+          "statusCode": 200,
+          "body": "[{\"id\":1,\"imagen\":\"/images/s1.jpg\",\"titulo\":\"Sistema Residencial 3kW\",\"descripcion\":\"Sistema fotovoltaico residencial básico de 3 kW.\",\"potencia_panel\":350,\"cantidad_paneles\":9,\"inversor\":120000,\"bateria\":0,\"cantidad_baterias\":0,\"estructura_cableado\":50000,\"instalacion_base\":200000,\"peso_envio\":45,\"tipo_techo\":\"Techo metálico\",\"region\":\"Región Metropolitana\",\"complejidad\":\"Media\",\"subsidio\":\"No\",\"envio\":\"Terrestre\",\"garantia\":\"10 años\",\"plan_pago\":\"Contado\",\"tipo_pie\":\"Porcentaje\",\"valor_pie\":10,\"precio_total\":1200000},{\"id\":2,\"imagen\":\"/images/s2.jpg\",\"titulo\":\"Sistema Comercial 10kW\",\"descripcion\":\"Solución comercial medio alcance 10 kW.\",\"potencia_panel\":400,\"cantidad_paneles\":25,\"inversor\":450000,\"bateria\":200000,\"cantidad_baterias\":2,\"estructura_cableado\":120000,\"instalacion_base\":500000,\"peso_envio\":200,\"tipo_techo\":\"Techo solar fijo\",\"region\":\"Región de Valparaíso\",\"complejidad\":\"Alta\",\"subsidio\":\"Sí\",\"envio\":\"Marítimo\",\"garantia\":\"12 años\",\"plan_pago\":\"Cuotas\",\"tipo_pie\":\"Monto\",\"valor_pie\":150000,\"precio_total\":4200000},{\"id\":3,\"imagen\":\"/images/s3.jpg\",\"titulo\":\"Sistema Autónomo + Baterías\",\"descripcion\":\"Sistema híbrido con baterías para zonas aisladas.\",\"potencia_panel\":350,\"cantidad_paneles\":30,\"inversor\":600000,\"bateria\":800000,\"cantidad_baterias\":4,\"estructura_cableado\":200000,\"instalacion_base\":900000,\"peso_envio\":500,\"tipo_techo\":\"Estructura suelo\",\"region\":\"Región de Los Lagos\",\"complejidad\":\"Alta\",\"subsidio\":\"No\",\"envio\":\"Terrestre\",\"garantia\":\"8 años\",\"plan_pago\":\"Contado\",\"tipo_pie\":\"Porcentaje\",\"valor_pie\":20,\"precio_total\":18000000}]",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "8ff4382c-ead4-4286-a28c-7981b47d0645",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/servicios/1",
+      "responses": [
+        {
+          "uuid": "e518bb94-3060-4f44-8715-4eafd0996db6",
+          "statusCode": 200,
+          "body": "{\"id\":1,\"imagen\":\"/images/s1.jpg\",\"titulo\":\"Sistema Residencial 3kW\",\"descripcion\":\"Sistema fotovoltaico residencial básico de 3 kW.\",\"potencia_panel\":350,\"cantidad_paneles\":9,\"inversor\":120000,\"bateria\":0,\"cantidad_baterias\":0,\"estructura_cableado\":50000,\"instalacion_base\":200000,\"peso_envio\":45,\"tipo_techo\":\"Techo metálico\",\"region\":\"Región Metropolitana\",\"complejidad\":\"Media\",\"subsidio\":\"No\",\"envio\":\"Terrestre\",\"garantia\":\"10 años\",\"plan_pago\":\"Contado\",\"tipo_pie\":\"Porcentaje\",\"valor_pie\":10,\"precio_total\":1200000}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "f35395fe-41b7-488a-819e-a7db74cfa517",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/servicios/2",
+      "responses": [
+        {
+          "uuid": "d0476ed0-6969-4bae-9d13-8dea837b1598",
+          "statusCode": 200,
+          "body": "{\"id\":2,\"imagen\":\"/images/s2.jpg\",\"titulo\":\"Sistema Comercial 10kW\",\"descripcion\":\"Solución comercial medio alcance 10 kW.\",\"potencia_panel\":400,\"cantidad_paneles\":25,\"inversor\":450000,\"bateria\":200000,\"cantidad_baterias\":2,\"estructura_cableado\":120000,\"instalacion_base\":500000,\"peso_envio\":200,\"tipo_techo\":\"Techo solar fijo\",\"region\":\"Región de Valparaíso\",\"complejidad\":\"Alta\",\"subsidio\":\"Sí\",\"envio\":\"Marítimo\",\"garantia\":\"12 años\",\"plan_pago\":\"Cuotas\",\"tipo_pie\":\"Monto\",\"valor_pie\":150000,\"precio_total\":4200000}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "07f84303-c683-409c-874b-34a8957a8637",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/servicios/3",
+      "responses": [
+        {
+          "uuid": "9d61b104-a79d-45a3-911a-e1f543e9c987",
+          "statusCode": 200,
+          "body": "{\"id\":3,\"imagen\":\"/images/s3.jpg\",\"titulo\":\"Sistema Autónomo + Baterías\",\"descripcion\":\"Sistema híbrido con baterías para zonas aisladas.\",\"potencia_panel\":350,\"cantidad_paneles\":30,\"inversor\":600000,\"bateria\":800000,\"cantidad_baterias\":4,\"estructura_cableado\":200000,\"instalacion_base\":900000,\"peso_envio\":500,\"tipo_techo\":\"Estructura suelo\",\"region\":\"Región de Los Lagos\",\"complejidad\":\"Alta\",\"subsidio\":\"No\",\"envio\":\"Terrestre\",\"garantia\":\"8 años\",\"plan_pago\":\"Contado\",\"tipo_pie\":\"Porcentaje\",\"valor_pie\":20,\"precio_total\":18000000}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "d08fb331-5d98-456d-94bb-387e4144a61c",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/planes",
+      "responses": [
+        {
+          "uuid": "ac03d650-9d0e-417b-9a9b-34e1424a6ebe",
+          "statusCode": 200,
+          "body": "[{\"id\":1,\"nombre\":\"Plan Básico\",\"descripcion\":\"Sistema residencial básico con monitoreo estándar.\",\"rango_potencia\":\"3-5 kW\",\"incluye\":\"Estudio energético, Instalación estándar, Monitoreo básico\",\"precio_base\":1200000,\"tiempo_instalacion\":\"1-2 días\",\"garantia\":\"10 años\",\"especificaciones_tecnicas\":\"Paneles 350W, Inversor 3kW, Cableado básico\"},{\"id\":2,\"nombre\":\"Plan Optimizado\",\"descripcion\":\"Sistema comercial con monitoreo avanzado.\",\"rango_potencia\":\"10-15 kW\",\"incluye\":\"Estudio avanzado, Instalación optimizada, Monitoreo avanzado\",\"precio_base\":4200000,\"tiempo_instalacion\":\"3-5 días\",\"garantia\":\"12 años\",\"especificaciones_tecnicas\":\"Paneles 400W, Inversor 10kW, Sistema inteligente\"},{\"id\":3,\"nombre\":\"Plan Autónomo\",\"descripcion\":\"Sistema híbrido con almacenamiento en baterías.\",\"rango_potencia\":\"Híbrido + baterías\",\"incluye\":\"Diseño off-grid, Almacenamiento, Soporte preferente\",\"precio_base\":18000000,\"tiempo_instalacion\":\"7-10 días\",\"garantia\":\"8 años\",\"especificaciones_tecnicas\":\"Paneles 350W, Inversor 600W, Baterías LiFePO4 (4 unidades)\"}]",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "b37fcc78-5ac8-4fc4-af74-7a59cf3f94eb",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/planes/1",
+      "responses": [
+        {
+          "uuid": "d3163fdf-543f-42e4-83ee-c2b18db0ae58",
+          "statusCode": 200,
+          "body": "{\"id\":1,\"nombre\":\"Plan Básico\",\"descripcion\":\"Sistema residencial básico con monitoreo estándar.\",\"rango_potencia\":\"3-5 kW\",\"incluye\":\"Estudio energético, Instalación estándar, Monitoreo básico\",\"precio_base\":1200000,\"tiempo_instalacion\":\"1-2 días\",\"garantia\":\"10 años\",\"especificaciones_tecnicas\":\"Paneles 350W, Inversor 3kW, Cableado básico\"}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "915c35de-2c65-42c2-b978-483b3e5f0ec3",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/planes/2",
+      "responses": [
+        {
+          "uuid": "bdc50ca6-5afd-4d11-8a87-299ac0b9dc70",
+          "statusCode": 200,
+          "body": "{\"id\":2,\"nombre\":\"Plan Optimizado\",\"descripcion\":\"Sistema comercial con monitoreo avanzado.\",\"rango_potencia\":\"10-15 kW\",\"incluye\":\"Estudio avanzado, Instalación optimizada, Monitoreo avanzado\",\"precio_base\":4200000,\"tiempo_instalacion\":\"3-5 días\",\"garantia\":\"12 años\",\"especificaciones_tecnicas\":\"Paneles 400W, Inversor 10kW, Sistema inteligente\"}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "133201cd-1a1a-4995-9fb3-796a6a02bfd1",
+      "type": "http",
+      "method": "get",
+      "endpoint": "api/planes/3",
+      "responses": [
+        {
+          "uuid": "656f2bef-7ca0-477c-864e-5534ee28a1c7",
+          "statusCode": 200,
+          "body": "{\"id\":3,\"nombre\":\"Plan Autónomo\",\"descripcion\":\"Sistema híbrido con almacenamiento en baterías.\",\"rango_potencia\":\"Híbrido + baterías\",\"incluye\":\"Diseño off-grid, Almacenamiento, Soporte preferente\",\"precio_base\":18000000,\"tiempo_instalacion\":\"7-10 días\",\"garantia\":\"8 años\",\"especificaciones_tecnicas\":\"Paneles 350W, Inversor 600W, Baterías LiFePO4 (4 unidades)\"}",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "latency": 0,
+          "default": true,
+          "label": "",
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "documentation": "",
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET, POST, PUT, DELETE, OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type, Authorization"
+    }
+  ],
+  "proxyReqHeaders": [],
+  "proxyResHeaders": [],
+  "callbacks": [],
+  "data": []
+}
