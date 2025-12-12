@@ -33,7 +33,7 @@ function ServiceList() {
       ) : (
       <div className="row">
         {servicios.map((servicio) => (
-          <div className="col-md-6 mb-4" key={servicio.id}>
+          <div className="col-md-4 mb-4" key={servicio.id}>
             <div className="card shadow h-100">
 
               {/* Imagen */}
@@ -44,48 +44,43 @@ function ServiceList() {
                 style={{ height: "250px", objectFit: "cover" }}
               />
 
-              <div className="card-body">
+              <div className="card-body d-flex flex-column">
 
                 {/* Título y descripción */}
-                <h4 className="card-title">{servicio.titulo}</h4>
-                <p className="text-muted">{servicio.descripcion}</p>
+                <h5 className="card-title">{servicio.titulo}</h5>
+                <p className="text-muted flex-grow-1">{servicio.descripcion}</p>
 
-                <hr />
+                {/* Información clave */}
+                <div className="mb-3">
+                  <div className="row text-center">
+                    <div className="col-6">
+                      <strong>{servicio.potencia_panel}W</strong><br />
+                      <small className="text-muted">Potencia</small>
+                    </div>
+                    <div className="col-6">
+                      <strong>{servicio.region}</strong><br />
+                      <small className="text-muted">Región</small>
+                    </div>
+                  </div>
+                </div>
 
-                {/* Datos técnicos */}
-                <h5>Datos técnicos</h5>
-                <ul className="list-group mb-3">
-                  <li className="list-group-item"><strong>Potencia panel:</strong> {servicio.potencia_panel} W</li>
-                  <li className="list-group-item"><strong>Cantidad paneles:</strong> {servicio.cantidad_paneles}</li>
-                  <li className="list-group-item"><strong>Inversor:</strong> ${servicio.inversor}</li>
-                  <li className="list-group-item"><strong>Batería:</strong> ${servicio.bateria}</li>
-                  <li className="list-group-item"><strong>Cantidad baterías:</strong> {servicio.cantidad_baterias}</li>
-                  <li className="list-group-item"><strong>Estruct./Cableado:</strong> ${servicio.estructura_cableado}</li>
-                  <li className="list-group-item"><strong>Instalación base:</strong> ${servicio.instalacion_base}</li>
-                  <li className="list-group-item"><strong>Peso envío:</strong> {servicio.peso_envio} kg</li>
-                  <li className="list-group-item"><strong>Tipo de techo:</strong> {servicio.tipo_techo}</li>
-                  <li className="list-group-item"><strong>Región:</strong> {servicio.region}</li>
-                  <li className="list-group-item"><strong>Complejidad:</strong> {servicio.complejidad}</li>
-                  <li className="list-group-item"><strong>Subsidio:</strong> {servicio.subsidio}</li>
-                  <li className="list-group-item"><strong>Método envío:</strong> {servicio.envio}</li>
-                  <li className="list-group-item"><strong>Garantía:</strong> {servicio.garantia}</li>
-                  <li className="list-group-item"><strong>Plan de pago:</strong> {servicio.plan_pago}</li>
-                  <li className="list-group-item"><strong>Tipo de pie:</strong> {servicio.tipo_pie}</li>
-                  <li className="list-group-item"><strong>Valor pie:</strong> {servicio.valor_pie}%</li>
-                </ul>
+                {/* Precio y garantía */}
+                <div className="mt-auto">
+                  <p className="mb-2">
+                    <strong className="text-success fs-5">${servicio.precio_total}</strong>
+                  </p>
+                  <p className="mb-2">
+                    <small className="text-muted">Garantía: {servicio.garantia}</small>
+                  </p>
 
-                {/* Precio final */}
-                <p className="fw-bold fs-5 text-success">
-                  Precio total: ${servicio.precio_total}
-                </p>
-
-                {/* 🔵 BOTÓN DE DETALLE */}
-                <Link
-                  to={`/services/${servicio.id}`}
-                  className="btn btn-primary w-100 mt-3"
-                >
-                  Ver detalle
-                </Link>
+                  {/* 🔵 BOTÓN DE DETALLE */}
+                  <Link
+                    to={`/services/${servicio.id}`}
+                    className="btn btn-primary w-100"
+                  >
+                    Ver detalles completos
+                  </Link>
+                </div>
 
               </div>
             </div>

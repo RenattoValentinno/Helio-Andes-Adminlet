@@ -6,7 +6,7 @@ function NavBar() {
   return (
     <nav className="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
       <div className="container">
-        <a className="navbar-brand fw-bold text-primary" href="#">
+        <a className="navbar-brand fw-bold text-primary" href="/">
           <img
             src="/HA.png"
             alt="HelioAndes"
@@ -27,33 +27,33 @@ function NavBar() {
         <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
           <ul className="navbar-nav align-items-center">
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#inicio">Inicio</a>
+              <Link className="nav-link" to="/">Inicio</Link>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#servicios">Servicios</a>
+              <button className="nav-link btn btn-link" onClick={() => {}}>Servicios</button>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#soluciones">Soluciones</a>
+              <button className="nav-link btn btn-link" onClick={() => {}}>Soluciones</button>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#demo-calculadora">DEMO</a>
+              <Link className="nav-link" to="/calculadora">DEMO</Link>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#planes">Planes</a>
+              <Link className="nav-link" to="/PlansList">Planes</Link>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#testimonios">Testimonios</a>
+              <button className="nav-link btn btn-link" onClick={() => {}}>Testimonios</button>
             </li>
             <li className="nav-item mx-2">
               <Link className="nav-link" to="/ServiceList">Lista Servicios</Link>
             </li>
             <li className="nav-item mx-2">
-              <a className="nav-link" href="#faq">FAQ</a>
+              <button className="nav-link btn btn-link" onClick={() => {}}>FAQ</button>
             </li>
             <li className="nav-item mx-2">
-              <a className="btn btn-success rounded-pill px-3" href="#contacto">
+              <button className="btn btn-success rounded-pill px-3" onClick={() => {}}>
                 Contacto
-              </a>
+              </button>
             </li>
           </ul>
         </div>
